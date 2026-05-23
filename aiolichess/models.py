@@ -53,16 +53,46 @@ class LichessUser:
 
 @dataclass
 class LichessStatistics:
-    """Represents a user's rating statistics across all formats."""
+    """Represents a user's rating statistics across all formats.
 
+    Covers the standard time controls (ultraBullet, bullet, blitz, rapid,
+    classical, correspondence), the chess variants exposed by
+    /api/account (chess960, crazyhouse, antichess, atomic, horde,
+    kingOfTheHill, racingKings, threeCheck) and puzzle.
+    """
+
+    # Standard time controls
+    ultra_bullet_rating: int | None = None
+    ultra_bullet_games: int | None = None
     bullet_rating: int | None = None
-    blitz_rating: int | None = None
-    rapid_rating: int | None = None
-    classical_rating: int | None = None
-    puzzle_rating: int | None = None
-    correspondence_rating: int | None = None
     bullet_games: int | None = None
+    blitz_rating: int | None = None
     blitz_games: int | None = None
+    rapid_rating: int | None = None
     rapid_games: int | None = None
+    classical_rating: int | None = None
     classical_games: int | None = None
+    correspondence_rating: int | None = None
+    correspondence_games: int | None = None
+
+    # Variants
+    chess960_rating: int | None = None
+    chess960_games: int | None = None
+    crazyhouse_rating: int | None = None
+    crazyhouse_games: int | None = None
+    antichess_rating: int | None = None
+    antichess_games: int | None = None
+    atomic_rating: int | None = None
+    atomic_games: int | None = None
+    horde_rating: int | None = None
+    horde_games: int | None = None
+    king_of_the_hill_rating: int | None = None
+    king_of_the_hill_games: int | None = None
+    racing_kings_rating: int | None = None
+    racing_kings_games: int | None = None
+    three_check_rating: int | None = None
+    three_check_games: int | None = None
+
+    # Puzzle
+    puzzle_rating: int | None = None
     puzzle_games: int | None = None
