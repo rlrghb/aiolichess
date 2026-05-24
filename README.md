@@ -164,18 +164,40 @@ Closes the session. Only closes if the session was created internally — never 
 
 **`LichessStatistics`**
 
+Rating and games-played counts across every perf exposed by `/api/account`.
+Any perf the user has never played is reported as `None`.
+
 | Field | Type |
 |---|---|
+| `ultra_bullet_rating` | `int \| None` |
+| `ultra_bullet_games` | `int \| None` |
 | `bullet_rating` | `int \| None` |
-| `blitz_rating` | `int \| None` |
-| `rapid_rating` | `int \| None` |
-| `classical_rating` | `int \| None` |
-| `puzzle_rating` | `int \| None` |
-| `correspondence_rating` | `int \| None` |
 | `bullet_games` | `int \| None` |
+| `blitz_rating` | `int \| None` |
 | `blitz_games` | `int \| None` |
+| `rapid_rating` | `int \| None` |
 | `rapid_games` | `int \| None` |
+| `classical_rating` | `int \| None` |
 | `classical_games` | `int \| None` |
+| `correspondence_rating` | `int \| None` |
+| `correspondence_games` | `int \| None` |
+| `chess960_rating` | `int \| None` |
+| `chess960_games` | `int \| None` |
+| `crazyhouse_rating` | `int \| None` |
+| `crazyhouse_games` | `int \| None` |
+| `antichess_rating` | `int \| None` |
+| `antichess_games` | `int \| None` |
+| `atomic_rating` | `int \| None` |
+| `atomic_games` | `int \| None` |
+| `horde_rating` | `int \| None` |
+| `horde_games` | `int \| None` |
+| `king_of_the_hill_rating` | `int \| None` |
+| `king_of_the_hill_games` | `int \| None` |
+| `racing_kings_rating` | `int \| None` |
+| `racing_kings_games` | `int \| None` |
+| `three_check_rating` | `int \| None` |
+| `three_check_games` | `int \| None` |
+| `puzzle_rating` | `int \| None` |
 | `puzzle_games` | `int \| None` |
 
 ---
